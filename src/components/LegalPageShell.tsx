@@ -26,7 +26,7 @@ export default function LegalPageShell({
           <Link href="/#calculator">Расчёт</Link>
           <Link href="/#faq">Вопросы</Link>
         </nav>
-        <Link className="button button-header" href="/demo-access">Посмотреть демо</Link>
+        <a className="button button-header" href="https://max.ru/id6319245888_3_bot?start=c1781844239895-1003085-ds" target="_blank" rel="noopener noreferrer">Попробовать бесплатно</a>
       </header>
 
       <div className="legal-content section-wrap">
@@ -37,9 +37,9 @@ export default function LegalPageShell({
           <p>{intro}</p>
         </div>
         <article className="legal-card">{children}</article>
-        <div className="legal-demo-note">
-          <b>Статус документа: демонстрационный шаблон.</b>
-          <span>Он подготовлен для тестового проекта и не заменяет утверждённые документы оператора. До реального запуска необходимо заполнить реквизиты и сверить текст с фактической обработкой данных.</span>
+        <div className="legal-status-note">
+          <b>Статус документа: проект для заполнения и согласования.</b>
+          <span>Перед публикацией укажите фактические реквизиты оператора и проверьте, что описанные процессы соответствуют реальной обработке персональных данных.</span>
         </div>
       </div>
 
@@ -53,9 +53,8 @@ export default function LegalPageShell({
           <Link href="/privacy">Политика обработки ПД <ArrowUpRight size={13} /></Link>
           <Link href="/consent">Согласие на обработку ПД <ArrowUpRight size={13} /></Link>
           <Link href="/cookies">Cookies и аналитика <ArrowUpRight size={13} /></Link>
-          <Link href="/demo-access">Демо-сценарий <ArrowUpRight size={13} /></Link>
         </div>
-        <small>Демонстрационная версия для тестового задания. Сбор контактных данных отключён.</small>
+        <small>На сайте нет формы для ввода контактов. Переход по кнопке открывает внешний MAX-бот SAMOSALE.</small>
       </footer>
     </main>
   );

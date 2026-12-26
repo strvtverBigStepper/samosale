@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://samosale.ru/</loc></url>
-  <url><loc>https://samosale.ru/privacy/</loc></url>
-  <url><loc>https://samosale.ru/consent/</loc></url>
-  <url><loc>https://samosale.ru/cookies/</loc></url>
-  <url><loc>https://samosale.ru/demo-access/</loc></url>
+  <url><loc>https://samosale.pages.dev/</loc></url>
+  <url><loc>https://samosale.pages.dev/privacy/</loc></url>
+  <url><loc>https://samosale.pages.dev/consent/</loc></url>
+  <url><loc>https://samosale.pages.dev/cookies/</loc></url>
 </urlset>

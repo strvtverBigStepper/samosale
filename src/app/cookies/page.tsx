@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import LegalPageShell from "../../components/LegalPageShell";
 
 export const metadata: Metadata = {
-  title: "Cookies и аналитика — SAMOSALE (демо)",
-  description: "Информация о cookies и аналитике в демонстрационной версии SAMOSALE.",
+  title: "Cookies и аналитика — SAMOSALE",
+  description: "Информация о cookies, аналитике и технических данных на сайте SAMOSALE.",
 };
 
 export default function CookiesPage() {
@@ -11,10 +11,10 @@ export default function CookiesPage() {
     <LegalPageShell
       eyebrow="ТЕХНОЛОГИИ САЙТА"
       title="Cookies и аналитика"
-      intro="Что использует текущая демонстрационная сборка SAMOSALE и что нужно проверить после публикации на выбранном хостинге."
+      intro="Какие технологии используются на сайте SAMOSALE и какие параметры зависят от выбранного хостинга."
     >
       <div className="legal-alert">
-        <strong>В исходном коде демо-версии не подключены необязательные трекеры.</strong>
+        <strong>В текущей конфигурации сайта необязательные трекеры не подключены.</strong>
         <p>Поэтому отдельный cookie-баннер не добавлен: он не должен имитировать управление технологиями, которых нет в проекте.</p>
       </div>
       <h2>1. Что не подключено в проекте</h2>

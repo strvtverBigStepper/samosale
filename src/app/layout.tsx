@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://samosale.ru"),
+  metadataBase: new URL("https://samosale.pages.dev"),
   title: "SAMOSALE для ресторанов — возвращайте гостей чаще",
-  description: "Программа лояльности и автоматические коммуникации для ресторанов, кафе и сетей. Посмотрите возможности SAMOSALE и откройте демонстрационный сценарий.",
+  description: "Программа лояльности и автоматические коммуникации для ресторанов, кафе и сетей. Посмотрите возможности SAMOSALE и попробуйте бесплатно.",
   icons: { icon: "/favicon.svg" },
   openGraph: { title: "SAMOSALE для ресторанов", description: "Помогайте гостям возвращаться с программой лояльности и автоматическими коммуникациями.", type: "website", locale: "ru_RU", images: [{ url: "/og.svg", width: 1200, height: 630, alt: "SAMOSALE — лояльность для ресторанов" }] },
 };
